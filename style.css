@@ -136,6 +136,248 @@ main {
     margin: 40px 20px;
 }
 
+.overview-section,
+.tools-section,
+.outcomes-section {
+    margin: 40px 20px;
+    padding: 40px;
+    background: var(--surface);
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(31, 41, 55, 0.08);
+}
+
+.overview-text {
+    max-width: 900px;
+    margin: 0 auto 24px;
+    color: #526175;
+    text-align: center;
+}
+
+.project-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.project-stats div {
+    padding: 18px 10px;
+    text-align: center;
+    border-radius: 12px;
+    background: #f1f5f9;
+}
+
+.project-stats strong,
+.project-stats span {
+    display: block;
+}
+
+.project-stats strong {
+    color: var(--blue);
+    font-size: 28px;
+}
+
+.project-stats span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.format-explanation {
+    margin-top: 18px;
+    padding: 16px 18px;
+    border-left: 4px solid var(--cyan);
+    border-radius: 10px;
+    background: #f1f5f9;
+}
+
+.format-explanation strong {
+    color: var(--navy);
+}
+
+.format-explanation p {
+    margin-top: 4px;
+    color: #64748b;
+}
+
+.file-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.file-meta span {
+    padding: 5px 8px;
+    border-radius: 999px;
+    background: #e8f2ff;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.card-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: -8px 0 20px;
+}
+
+.card-tags span {
+    padding: 5px 8px;
+    border-radius: 999px;
+    background: #e8f2ff;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.practicals-section {
+    margin: 40px 20px;
+}
+
+.practical-group {
+    margin-bottom: 28px;
+    padding: 26px;
+    background: var(--surface);
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(31, 41, 55, 0.08);
+}
+
+.practical-group-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.practical-group-heading > span {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    flex: 0 0 52px;
+    place-items: center;
+    border-radius: 14px;
+    background: var(--navy);
+    color: white;
+    font-weight: 800;
+}
+
+.practical-group-heading h3 {
+    color: var(--navy);
+    font-size: 24px;
+}
+
+.practical-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.practical-grid.single-feature {
+    grid-template-columns: 1fr;
+}
+
+.practical-card {
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid var(--cyan);
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.practical-card h3 {
+    margin: 5px 0 8px;
+    color: var(--navy);
+}
+
+.practical-card p {
+    color: #64748b;
+    margin-bottom: 14px;
+}
+
+.work-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 12px 0 14px;
+}
+
+.work-preview a {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #dbe3ed;
+}
+
+.work-preview img {
+    width: 100%;
+    height: 150px;
+    display: block;
+    object-fit: cover;
+}
+
+.work-preview.animation-preview {
+    grid-template-columns: 1fr;
+}
+
+.work-preview.animation-preview img {
+    height: 220px;
+    object-fit: contain;
+    background: #edf3f8;
+}
+
+.work-status {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #eef6ff;
+    color: #64748b;
+}
+
+.work-status strong {
+    color: var(--blue);
+}
+
+.practical-audio,
+.practical-video {
+    width: 100%;
+    margin: 10px 0 8px;
+}
+
+.practical-video {
+    max-height: 220px;
+    border-radius: 8px;
+    background: #0f172a;
+}
+
+.practical-card .card-tags {
+    justify-content: flex-start;
+    margin: 0 0 16px;
+}
+
+.practical-number {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.practical-link {
+    display: inline-block;
+    color: var(--blue);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.practical-link:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
 .activity-container {
     display: flex;
     gap: 25px;
@@ -259,6 +501,22 @@ main {
     color: #64748b;
 }
 
+.source-download-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 14px;
+    padding: 9px 14px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: white;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.source-download-link:hover {
+    background: var(--navy);
+}
+
 .process-section {
     margin-top: 10px;
 }
@@ -317,6 +575,28 @@ main {
     box-shadow: 0 12px 35px rgba(31, 41, 55, 0.10);
 }
 
+.audio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.audio-grid .audio-card {
+    max-width: none;
+}
+
+.audio-grid .audio-card:last-child {
+    grid-column: 1 / -1;
+}
+
+.audio-details .file-name {
+    margin: 10px 0 8px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    word-break: break-word;
+}
+
 .audio-icon {
     width: 120px;
     height: 120px;
@@ -340,6 +620,103 @@ main {
 .audio-details audio {
     width: 100%;
     max-width: 100%;
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.project-actions a {
+    display: inline-block;
+    padding: 9px 12px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.project-actions a:last-child {
+    background: #e8f2ff;
+    color: var(--blue);
+}
+
+.project-actions a:hover {
+    filter: brightness(0.92);
+}
+
+.tools-grid,
+.outcome-grid {
+    display: grid;
+    gap: 18px;
+}
+
+.tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tool-card {
+    padding: 22px;
+    border-left: 4px solid var(--cyan);
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.tool-card h3 {
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+.tool-card p {
+    color: #64748b;
+}
+
+.outcome-grid {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: stretch;
+}
+
+.outcome-grid ul {
+    margin: 0;
+    padding: 24px 24px 24px 44px;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.outcome-grid li {
+    margin: 8px 0;
+    color: #526175;
+}
+
+.outcome-highlight {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    color: white;
+}
+
+.outcome-highlight span {
+    color: #93c5fd;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.outcome-highlight strong {
+    margin: 6px 0;
+    font-size: 20px;
+}
+
+.outcome-highlight p {
+    color: #dbeafe;
 }
 
 
@@ -390,6 +767,14 @@ body.audio-page .footer {
         padding: 22px 18px;
     }
 
+    .audio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .audio-grid .audio-card:last-child {
+        grid-column: auto;
+    }
+
     .audio-icon {
         margin: 0 auto;
     }
@@ -404,6 +789,42 @@ body.audio-page .footer {
 
     .process-list {
         grid-template-columns: 1fr;
+    }
+
+    .overview-section,
+    .tools-section,
+    .outcomes-section {
+        margin: 28px 16px;
+        padding: 24px 18px;
+    }
+
+    .project-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tools-grid,
+    .outcome-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .practical-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .practical-group {
+        padding: 20px 16px;
+    }
+
+    .practical-group-heading h3 {
+        font-size: 20px;
+    }
+
+    .work-preview {
+        grid-template-columns: 1fr;
+    }
+
+    .work-preview img {
+        height: 190px;
     }
 
     body.audio-page .footer {
